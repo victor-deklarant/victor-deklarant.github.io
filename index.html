@@ -181,6 +181,49 @@
   .service-card h3{font-family:var(--font-serif);font-size:1.32rem;line-height:1.25;margin:0 0 10px}
   .service-card p{margin:0;color:var(--muted);font-size:15.5px}
 
+  /* ---------- Альта-ГТД ---------- */
+  .tool{position:relative;overflow:hidden}
+  .tool::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(680px 420px at 92% 18%, rgba(185,121,63,.13), transparent 65%);
+  }
+  .tool-grid{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px);align-items:center}
+  .tool-copy p{color:var(--muted);margin:0 0 22px;font-size:1.05rem;max-width:52ch}
+  .tool-list{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:12px}
+  .tool-list li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+  .tool-list .tick{background:var(--forest);color:#f4eee2;width:22px;height:22px;margin-top:2px}
+  .tool-visual{position:relative;margin:0;min-width:0}
+  .tool-stage{position:relative}
+  .tool-frame{
+    position:relative;background:#fffdf8;border:1px solid rgba(22,36,31,.12);border-radius:20px;
+    padding:10px;box-shadow:0 28px 64px rgba(18,54,43,.18), 0 4px 12px rgba(18,54,43,.08);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .tool-frame:hover{transform:translateY(-4px);box-shadow:0 34px 74px rgba(18,54,43,.22), 0 4px 12px rgba(18,54,43,.08)}
+  .tool-shot{position:relative;display:block;border-radius:12px;overflow:hidden;text-decoration:none}
+  .tool-shot:focus-visible{outline:3px solid rgba(185,121,63,.65);outline-offset:3px}
+  .tool-shot img{display:block;width:100%;height:auto;border-radius:12px}
+  .tool-zoom{
+    position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;
+    padding:8px 12px;border-radius:999px;background:rgba(12,40,31,.86);color:#fbf7ee;
+    font-size:12.5px;font-weight:600;text-decoration:none;line-height:1;
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);
+    transition:background .2s ease;
+  }
+  .tool-shot:hover .tool-zoom{background:rgba(12,40,31,1)}
+  .tool-zoom svg{width:14px;height:14px}
+  .tool-brand{
+    position:absolute;left:-14px;bottom:-24px;display:flex;align-items:center;gap:12px;
+    background:#fffdf8;border:1px solid rgba(22,36,31,.1);border-radius:16px;padding:10px 16px 10px 10px;
+    box-shadow:0 18px 40px rgba(11,36,28,.18);max-width:calc(100% - 12px);
+  }
+  .tool-brand img{display:block;width:92px;height:auto;border-radius:10px;flex:none}
+  .tool-brand b{display:block;font-family:var(--font-serif);font-size:1.02rem;line-height:1.2;color:var(--forest)}
+  .tool-brand span{display:block;font-size:12px;line-height:1.35;color:var(--muted);margin-top:2px}
+  .tool-visual figcaption{margin:44px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+  .tool-visual figcaption a{color:inherit;text-decoration:underline;text-decoration-color:rgba(22,36,31,.25);text-underline-offset:2px}
+  .tool-visual figcaption a:hover{color:var(--forest)}
+
   /* ---------- Как проходит работа ---------- */
   .process{
     position:relative;overflow:hidden;color:#f4eee2;
@@ -322,6 +365,8 @@
     .nav{display:none}
     .hero-grid{grid-template-columns:minmax(0,1fr)}
     .hero-visual{max-width:560px;width:100%;margin:6px auto 0}
+    .tool-grid{grid-template-columns:minmax(0,1fr)}
+    .tool-visual{max-width:640px;width:100%;margin:8px auto 0}
     .pricing-grid{grid-template-columns:minmax(0,1fr)}
     .faq-grid{grid-template-columns:minmax(0,1fr);gap:28px}
     .contact-grid{grid-template-columns:minmax(0,1fr)}
@@ -341,6 +386,12 @@
       box-shadow:0 8px 20px rgba(11,36,28,.08);animation:none;padding:10px 14px;
     }
     .float-badge b{font-size:1.2rem}
+    .tool-frame{padding:7px;border-radius:16px}
+    .tool-shot img{border-radius:10px}
+    .tool-zoom{right:10px;bottom:10px;padding:7px 10px;font-size:12px}
+    .tool-brand{position:static;margin-top:12px;max-width:100%;display:inline-flex}
+    .tool-brand img{width:76px}
+    .tool-visual figcaption{margin-top:14px}
     .faq-list details p{padding-right:0}
     .price-card .btn{width:100%}
   }
@@ -499,6 +550,49 @@
           <p>Сделаю статформы по ЕАЭС — Казахстан, Беларусь, Киргизия, Армения. Посчитаю платежи, проверю контракт и транспортные документы.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- ==================== АЛЬТА-ГТД ==================== -->
+  <section id="tool" class="section tool">
+    <div class="container tool-grid">
+      <div class="tool-copy reveal">
+        <span class="eyebrow">Инструмент</span>
+        <h2>Работаю в «Альта-ГТД»</h2>
+        <p>Декларации на экспорт лесоматериалов готовлю в профессиональной программе «Альта-ГТД». В ней собираю декларацию целиком — от графы 31 и платежей до статформ и комплекта документов.</p>
+        <ul class="tool-list">
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Графа 31 без типовых запросов: порода, сорт, размеры, объёмы с корой и без, допуски</span></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Платежи рассчитаны до подачи декларации</span></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Статформы по ЕАЭС и документы под СТ-1 — в том же комплекте</span></li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact">Обсудить декларацию</a>
+      </div>
+
+      <figure class="tool-visual reveal" style="--d:.08s">
+        <div class="tool-stage">
+          <div class="tool-frame">
+            <a class="tool-shot" href="assets/alta-gtd.jpg" target="_blank" rel="noopener" aria-label="Открыть скриншот программы «Альта-ГТД» в полном размере">
+              <img src="assets/alta-gtd.jpg"
+                   srcset="assets/alta-gtd-sm.jpg 640w, assets/alta-gtd.jpg 1251w"
+                   sizes="(max-width: 980px) 92vw, 560px"
+                   width="1251" height="703" loading="lazy" decoding="async"
+                   alt="Программа «Альта-ГТД»: открытая форма декларации на товары с заполненными графами">
+              <span class="tool-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                Увеличить
+              </span>
+            </a>
+          </div>
+          <div class="tool-brand">
+            <img src="assets/alta-gtd-logo.jpg" width="870" height="490" loading="lazy" decoding="async" alt="Логотип программы «Альта-ГТД» от «Альта-Софт»">
+            <div>
+              <b>«Альта-ГТД»</b>
+              <span>программа для таможенного оформления</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>На скриншоте — демонстрационная декларация. Изображение — с <a href="https://www.alta.ru/programs/alta-gtd/" target="_blank" rel="noopener">официальной страницы «Альта-ГТД»</a>.</figcaption>
+      </figure>
     </div>
   </section>
 
