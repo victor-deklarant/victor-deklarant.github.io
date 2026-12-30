@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Экспорт леса и пиломатериалов: оформлю без лишних запросов таможни — Виктор Викторович</title>
+<meta name="description" content="Таможенное декларирование экспорта лесоматериалов: кругляк, пиломатериалы, щепа. Работаю в «Альта-ГТД». Выпуск за 1 рабочий день, от 3 000 до 7 000 ₽ за декларацию. Удалённо, по договору, подача во все ЦЭДы. Лесосибирск.">
+<meta name="theme-color" content="#12362b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Экспорт леса и пиломатериалов: оформлю без лишних запросов таможни">
+<meta property="og:description" content="Таможенный декларант с 2008 года. Кругляк, пиломатериалы, щепа. Графа 31 без типовых запросов, выпуск за 1 рабочий день, от 3 000 ₽. Работаю удалённо по всей РФ.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312362b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23f3e7d2'%3E%D0%92%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root{
+    --bg:#f5f1e8;
+    --bg-soft:#fbf9f3;
+    --ink:#16241f;
+    --muted:#55645c;
+    --forest:#12362b;
+    --forest-2:#0c281f;
+    --wood:#b9793f;
+    --wood-2:#d9a25f;
+    --card:#fffdf8;
+    --line:rgba(22,36,31,.12);
+    --radius:18px;
+    --shadow:0 20px 50px rgba(18,54,43,.10);
+    --maxw:1120px;
+    --font-serif:Georgia,"Times New Roman",serif;
+    --font-sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:88px}
+  body{
+    margin:0;
+    font-family:var(--font-sans);
+    font-size:17px;
+    line-height:1.6;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  svg{display:block}
+  .container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  ::selection{background:rgba(185,121,63,.28)}
+
+  /* ---------- Кнопки ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:15px 26px;border-radius:999px;border:1px solid transparent;
+    font-family:var(--font-sans);font-size:16px;font-weight:600;line-height:1.2;
+    text-decoration:none;cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid rgba(185,121,63,.55);outline-offset:3px}
+  .btn-primary{background:var(--forest);color:#fdf9f0;box-shadow:0 10px 24px rgba(18,54,43,.22)}
+  .btn-primary:hover{background:var(--forest-2);box-shadow:0 14px 30px rgba(18,54,43,.28)}
+  .btn-ghost{border-color:rgba(18,54,43,.28);color:var(--forest);background:transparent}
+  .btn-ghost:hover{background:rgba(18,54,43,.06)}
+  .btn-sm{padding:10px 18px;font-size:14px}
+
+  /* ---------- Шапка ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,242,233,.88);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .brand-mark{
+    flex:none;width:40px;height:40px;border-radius:12px;background:var(--forest);color:#f3e7d2;
+    display:grid;place-items:center;font-family:var(--font-serif);font-weight:700;font-size:15px;letter-spacing:.04em;
+  }
+  .brand-name{font-family:var(--font-serif);font-weight:700;font-size:16.5px;line-height:1.15;white-space:nowrap}
+  .brand-sub{font-size:12px;color:var(--muted);line-height:1.25;white-space:nowrap}
+  .nav{display:flex;gap:28px}
+  .nav a{text-decoration:none;font-size:15px;color:var(--ink);opacity:.78;transition:opacity .2s}
+  .nav a:hover{opacity:1}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,90px) 0 clamp(58px,7vw,98px)}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(720px 430px at 90% 6%, rgba(185,121,63,.17), transparent 65%),
+      radial-gradient(640px 480px at -5% 100%, rgba(18,54,43,.10), transparent 60%);
+  }
+  .rings{position:absolute;right:-170px;top:-150px;width:660px;height:660px;opacity:.55;pointer-events:none}
+  .hero-grid{
+    position:relative;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+    gap:clamp(32px,5vw,64px);align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;color:var(--wood);
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--wood)}
+  h1{
+    font-family:var(--font-serif);font-weight:700;
+    font-size:clamp(2.05rem,4.4vw,3.45rem);line-height:1.08;letter-spacing:-.01em;
+    margin:18px 0 22px;
+  }
+  h1 .accent{color:var(--wood);font-style:italic}
+  .lead{font-size:clamp(1.02rem,1.4vw,1.16rem);color:var(--muted);max-width:56ch;margin:0 0 30px}
+  .lead b{color:var(--ink);font-weight:600}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:10px 24px;padding:0;margin:0;list-style:none;font-size:14.5px;color:var(--muted)}
+  .hero-facts li{display:flex;align-items:center;gap:8px}
+  .hero-facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--wood);flex:none}
+
+  .hero-visual{position:relative;padding:54px 16px 56px;min-width:0}
+  .doc{
+    position:relative;padding:26px 26px 22px;border-radius:28px;color:#f4eee2;
+    background:linear-gradient(160deg,#174538 0%,#0e2c23 62%,#0b241c 100%);
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 34px 80px rgba(11,36,28,.35), inset 0 1px 0 rgba(255,255,255,.08);
+    transform:rotate(-1.5deg);
+  }
+  .doc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:18px}
+  .doc-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--wood-2);font-weight:700}
+  .doc-title{font-family:var(--font-serif);font-size:1.35rem;margin-top:4px;line-height:1.2}
+  .doc-tag{
+    flex:none;font-size:12px;font-weight:700;letter-spacing:.06em;padding:6px 11px;white-space:nowrap;
+    border:1px solid rgba(217,162,95,.55);border-radius:999px;color:#f0c58e;
+  }
+  .doc-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .doc-list li{
+    display:flex;gap:12px;align-items:flex-start;padding:11px 13px;border-radius:14px;
+    background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);
+  }
+  .tick{
+    flex:none;width:24px;height:24px;border-radius:50%;background:var(--wood-2);color:#1c2a1f;
+    display:grid;place-items:center;margin-top:1px;
+  }
+  .tick svg{width:14px;height:14px}
+  .doc-list b{display:block;font-size:14.5px;font-weight:600;color:#fbf8f1;line-height:1.3}
+  .doc-list small{display:block;font-size:12.5px;line-height:1.45;color:rgba(244,238,226,.68);margin-top:2px}
+  .doc-foot{margin-top:16px;font-size:11.5px;color:rgba(244,238,226,.55)}
+  .float-badge{
+    position:absolute;z-index:2;display:flex;flex-direction:column;gap:2px;line-height:1.15;
+    background:#fffdf8;border:1px solid rgba(22,36,31,.1);border-radius:16px;padding:12px 16px;
+    box-shadow:0 18px 40px rgba(11,36,28,.18);
+  }
+  .float-badge b{font-family:var(--font-serif);font-size:1.5rem;color:var(--forest);letter-spacing:-.01em}
+  .float-badge span{font-size:12px;color:var(--muted);white-space:nowrap}
+  .badge-1{top:0;right:-6px;animation:float 6s ease-in-out infinite}
+  .badge-2{bottom:0;left:-10px;animation:float 7s ease-in-out .8s infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+  /* ---------- Секции ---------- */
+  .section{padding:clamp(64px,8vw,108px) 0}
+  .section-head{max-width:740px;margin-bottom:clamp(32px,4vw,52px)}
+  h2{
+    font-family:var(--font-serif);font-weight:700;letter-spacing:-.01em;
+    font-size:clamp(1.75rem,3.2vw,2.6rem);line-height:1.14;margin:14px 0 14px;
+  }
+  .section-head p{color:var(--muted);margin:0;font-size:1.05rem}
+  .light .eyebrow{color:var(--wood-2)}
+  .light .eyebrow::before{background:var(--wood-2)}
+
+  /* ---------- Услуги ---------- */
+  .services{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .service-card{
+    position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 28px 30px;box-shadow:0 6px 20px rgba(18,54,43,.05);overflow:hidden;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .service-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(18,54,43,.10)}
+  .service-num{position:absolute;top:20px;right:24px;font-family:var(--font-serif);font-size:15px;color:var(--wood);letter-spacing:.08em}
+  .service-icon{
+    width:48px;height:48px;border-radius:14px;background:rgba(18,54,43,.07);color:var(--forest);
+    display:grid;place-items:center;margin-bottom:18px;
+  }
+  .service-icon svg{width:24px;height:24px}
+  .service-card h3{font-family:var(--font-serif);font-size:1.32rem;line-height:1.25;margin:0 0 10px}
+  .service-card p{margin:0;color:var(--muted);font-size:15.5px}
+
+  /* ---------- Как проходит работа ---------- */
+  .process{
+    position:relative;overflow:hidden;color:#f4eee2;
+    background:radial-gradient(900px 500px at 88% 0%, rgba(185,121,63,.22), transparent 60%), var(--forest);
+  }
+  .process h2{color:#fbf7ee}
+  .process .section-head p{color:rgba(244,238,226,.72)}
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .step{border-top:1px solid rgba(244,238,226,.2);padding-top:22px}
+  .step-num{
+    display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;
+    background:var(--wood);color:#fff;font-weight:700;font-size:15px;margin-bottom:16px;
+  }
+  .step h3{font-family:var(--font-serif);font-size:1.35rem;line-height:1.25;margin:0 0 10px;color:#fbf7ee}
+  .step p{margin:0;color:rgba(244,238,226,.72);font-size:15.5px}
+  .process-note{
+    margin-top:38px;display:inline-flex;align-items:center;gap:10px;
+    font-size:14px;color:rgba(244,238,226,.62);
+  }
+  .process-note svg{width:18px;height:18px;color:var(--wood-2);flex:none}
+
+  /* ---------- Стоимость ---------- */
+  .pricing-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,4vw,52px);align-items:start}
+  .price-card{
+    position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;
+    padding:clamp(26px,3.4vw,40px);box-shadow:var(--shadow);overflow:hidden;
+  }
+  .price-card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--wood),var(--wood-2))}
+  .price-label{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+  .price{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;
+    font-family:var(--font-serif);font-weight:700;font-size:clamp(2.25rem,4.6vw,3.35rem);
+    line-height:1.05;letter-spacing:-.02em;color:var(--forest);margin:14px 0 8px;
+  }
+  .price-from{font-family:var(--font-sans);font-size:.4em;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--muted)}
+  .price-dash{color:var(--wood);font-weight:400}
+  .price-cur{font-size:.62em;color:var(--wood)}
+  .price-note{color:var(--muted);font-size:14.5px;margin-bottom:22px}
+  .price-compare{
+    display:flex;flex-wrap:wrap;gap:12px 14px;align-items:flex-start;
+    background:rgba(185,121,63,.09);border:1px solid rgba(185,121,63,.22);border-radius:16px;
+    padding:16px 18px;margin-bottom:26px;
+  }
+  .price-compare p{margin:0;font-size:15px;line-height:1.5;flex:1 1 240px}
+  .price-compare b{white-space:nowrap}
+  .compare-badge{
+    flex:none;background:var(--wood);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;
+    text-transform:uppercase;border-radius:999px;padding:5px 10px;margin-top:2px;
+  }
+  .price-card .btn{width:100%}
+  .terms{padding:6px 2px}
+  .terms h3{font-family:var(--font-serif);font-size:1.55rem;line-height:1.25;margin:0 0 20px}
+  .check-list{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:14px}
+  .check-list li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+  .check-list .tick{background:var(--forest);color:#f4eee2;width:22px;height:22px;margin-top:3px}
+  .exclusion{
+    display:flex;gap:12px;align-items:flex-start;
+    background:rgba(22,36,31,.05);border:1px dashed rgba(22,36,31,.24);border-radius:14px;padding:14px 16px;
+  }
+  .exclusion-icon{
+    flex:none;width:22px;height:22px;border-radius:50%;background:rgba(156,58,40,.12);color:#9c3a28;
+    display:grid;place-items:center;margin-top:2px;
+  }
+  .exclusion-icon svg{width:12px;height:12px}
+  .exclusion p{margin:0;font-size:14.5px;color:var(--muted)}
+  .exclusion b{color:var(--ink)}
+
+  /* ---------- Вопросы ---------- */
+  .faq{background:var(--bg-soft);border-top:1px solid var(--line)}
+  .faq-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+  .faq-grid .section-head{margin-bottom:0}
+  .faq-list details{border-bottom:1px solid var(--line)}
+  .faq-list details summary{
+    list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;
+    padding:20px 0;font-family:var(--font-serif);font-size:1.18rem;font-weight:700;line-height:1.3;color:var(--ink);
+  }
+  .faq-list details summary::-webkit-details-marker{display:none}
+  .faq-list details summary:focus-visible{outline:3px solid rgba(185,121,63,.55);outline-offset:2px;border-radius:6px}
+  .faq-plus{
+    flex:none;position:relative;width:30px;height:30px;border-radius:50%;
+    border:1px solid rgba(22,36,31,.22);transition:background .2s, border-color .2s;
+  }
+  .faq-plus::before,.faq-plus::after{
+    content:"";position:absolute;left:50%;top:50%;width:12px;height:1.6px;background:var(--forest);
+    transform:translate(-50%,-50%);transition:transform .25s ease, background .2s;
+  }
+  .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+  .faq-list details[open] .faq-plus{background:var(--forest);border-color:var(--forest)}
+  .faq-list details[open] .faq-plus::before,.faq-list details[open] .faq-plus::after{background:#f4eee2}
+  .faq-list details[open] .faq-plus::after{transform:translate(-50%,-50%) rotate(0deg)}
+  .faq-list details p{margin:0 0 20px;color:var(--muted);font-size:15.5px;max-width:62ch;padding-right:40px}
+
+  /* ---------- Контакты ---------- */
+  .contact{
+    position:relative;overflow:hidden;color:#f4eee2;padding:clamp(64px,8vw,108px) 0;
+    background:
+      radial-gradient(800px 480px at 10% 8%, rgba(185,121,63,.22), transparent 60%),
+      linear-gradient(160deg,#14402f 0%,#0d2b21 68%,#0a231b 100%);
+  }
+  .contact-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,64px);align-items:center}
+  .contact h2{color:#fbf7ee;font-size:clamp(1.9rem,3.4vw,2.8rem);margin-bottom:16px}
+  .contact-copy p{color:rgba(244,238,226,.75);font-size:1.05rem;max-width:50ch;margin:0 0 22px}
+  .contact-tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+  .contact-tags li{border:1px solid rgba(244,238,226,.25);border-radius:999px;padding:6px 14px;font-size:13.5px;color:rgba(244,238,226,.85)}
+  .contact-card{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;
+    padding:clamp(22px,3vw,32px);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  }
+  .contact-card-title{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--wood-2);margin-bottom:16px}
+  .contact-links{display:grid;gap:12px}
+  .contact-link{
+    display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;text-decoration:none;color:#fbf7ee;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+    transition:background .2s, transform .2s, border-color .2s;
+  }
+  .contact-link:hover{background:rgba(255,255,255,.13);transform:translateY(-2px);border-color:rgba(217,162,95,.55)}
+  .contact-link:focus-visible{outline:3px solid rgba(217,162,95,.6);outline-offset:2px}
+  .contact-link .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(217,162,95,.18);color:var(--wood-2);display:grid;place-items:center}
+  .contact-link .ic svg{width:20px;height:20px}
+  .contact-link b{display:block;font-size:15.5px;line-height:1.25}
+  .contact-link small{display:block;color:rgba(244,238,226,.65);font-size:13px;line-height:1.35;word-break:break-word}
+  .contact-link .arr{margin-left:auto;color:var(--wood-2);flex:none}
+  .contact-link .arr svg{width:18px;height:18px}
+  .contact-hint{margin:16px 0 0;font-size:13px;line-height:1.5;color:rgba(244,238,226,.6)}
+
+  /* ---------- Подвал ---------- */
+  .site-footer{background:#081d16;color:rgba(244,238,226,.6);padding:26px 0;font-size:13.5px;border-top:1px solid rgba(255,255,255,.08)}
+  .footer-inner{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+  .footer-links{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .footer-links a{color:rgba(244,238,226,.72);text-decoration:none}
+  .footer-links a:hover{color:#fbf7ee}
+
+  /* ---------- Появление при прокрутке ---------- */
+  .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease;transition-delay:var(--d,0s)}
+  .js .reveal.is-visible{opacity:1;transform:none}
+
+  /* ---------- Адаптив ---------- */
+  @media (max-width:980px){
+    .nav{display:none}
+    .hero-grid{grid-template-columns:minmax(0,1fr)}
+    .hero-visual{max-width:560px;width:100%;margin:6px auto 0}
+    .pricing-grid{grid-template-columns:minmax(0,1fr)}
+    .faq-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+    .contact-grid{grid-template-columns:minmax(0,1fr)}
+    .steps{grid-template-columns:minmax(0,1fr);gap:26px}
+  }
+  @media (max-width:760px){
+    .services-grid{grid-template-columns:minmax(0,1fr)}
+  }
+  @media (max-width:640px){
+    .container{padding:0 18px}
+    .header-inner{height:64px;gap:12px}
+    .brand-sub{display:none}
+    .hero-visual{display:flex;flex-direction:column;gap:12px;padding:0}
+    .doc{transform:none;padding:22px 18px 18px;border-radius:22px}
+    .float-badge{
+      position:static;flex-direction:row;align-items:baseline;gap:8px;align-self:flex-start;
+      box-shadow:0 8px 20px rgba(11,36,28,.08);animation:none;padding:10px 14px;
+    }
+    .float-badge b{font-size:1.2rem}
+    .faq-list details p{padding-right:0}
+    .price-card .btn{width:100%}
+  }
+  @media (max-width:420px){
+    .brand-name{font-size:14.5px}
+    .btn{padding:14px 20px;font-size:15px}
+    .btn-sm{padding:9px 14px;font-size:13px}
+    .doc-head{flex-direction:column}
+    .doc-list li{padding:10px 11px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none !important;transition:none !important}
+    .js .reveal{opacity:1;transform:none}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Виктор Викторович — таможенный декларант",
+  "description": "Таможенное декларирование экспорта лесоматериалов: кругляк, пиломатериалы, щепа. Работаю удалённо по всей России.",
+  "areaServed": "RU",
+  "address": { "@type": "PostalAddress", "addressLocality": "Лесосибирск", "addressCountry": "RU" },
+  "telephone": "+7 908 011-84-96",
+  "email": "faxx20@mail.ru",
+  "priceRange": "3000–7000 ₽"
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Виктор Викторович — в начало страницы">
+      <span class="brand-mark" aria-hidden="true">ВВ</span>
+      <span>
+        <span class="brand-name">Виктор Викторович</span><br>
+        <span class="brand-sub">таможенный декларант · Лесосибирск</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Разделы страницы">
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаю</a>
+      <a href="#pricing">Стоимость</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#contact">Написать в чат</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero">
+    <svg class="rings" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+      <g stroke="#12362b" stroke-width="1.6" opacity=".22">
+        <circle cx="300" cy="300" r="48"/>
+        <circle cx="300" cy="300" r="74"/>
+        <circle cx="300" cy="300" r="100"/>
+        <circle cx="300" cy="300" r="126"/>
+        <circle cx="300" cy="300" r="152"/>
+        <circle cx="300" cy="300" r="178"/>
+        <circle cx="300" cy="300" r="204"/>
+        <circle cx="300" cy="300" r="230"/>
+        <circle cx="300" cy="300" r="256"/>
+        <circle cx="300" cy="300" r="282"/>
+      </g>
+      <circle cx="300" cy="300" r="44" fill="#b9793f" opacity=".2"/>
+    </svg>
+
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Таможенный декларант · Лесосибирск</span>
+        <h1>Экспорт леса и пиломатериалов: <span class="accent">оформлю без лишних запросов таможни</span></h1>
+        <p class="lead"><b>Виктор Викторович.</b> Работаю в программе «Альта-ГТД». Специализируюсь на экспорте лесоматериалов — кругляк, пиломатериалы, щепа. Сделаю так, чтобы таможня не тормозила вашу партию, а вы не теряли деньги на простоях.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">
+            Написать в чат
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#pricing">Стоимость и условия</a>
+        </div>
+        <ul class="hero-facts">
+          <li>Подача во все ЦЭДы</li>
+          <li>По всей РФ, удалённо</li>
+          <li>Договор, оплата «в белую»</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="doc">
+          <div class="doc-head">
+            <div>
+              <div class="doc-kicker">Декларация на товары</div>
+              <div class="doc-title">Экспорт лесоматериалов</div>
+            </div>
+            <span class="doc-tag">ТН ВЭД 4407</span>
+          </div>
+          <ul class="doc-list">
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <div><b>Графа 31 — без типовых запросов</b><small>Порода (русское и латинское название), сорт, размеры, объёмы с корой и без, допуски.</small></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <div><b>Платежи рассчитаны</b><small>До подачи декларации.</small></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <div><b>Документы под СТ-1</b><small>Подготовлены — вам остаётся подать в ТПП.</small></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <div><b>Статформы по ЕАЭС</b><small>Казахстан, Беларусь, Киргизия, Армения.</small></div>
+            </li>
+          </ul>
+          <div class="doc-foot">* Выпуск за 1 рабочий день — если документы в порядке</div>
+        </div>
+        <div class="float-badge badge-1"><b>1 рабочий день</b><span>выпуск</span></div>
+        <div class="float-badge badge-2"><b>с 2008 года</b><span>в декларировании</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== УСЛУГИ ==================== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Что вы получаете</span>
+        <h2>Беру на себя то, из-за чего таможня чаще всего тормозит партию</h2>
+        <p>Кругляк, пиломатериалы, щепа — от графы 31 и платежей до статформ по ЕАЭС.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-num">01</span>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg></div>
+          <h3>Графа 31 без типовых запросов</h3>
+          <p>Сразу прописываю породу (русское и латинское название), сорт, размеры, объёмы с корой и без, допуски. Это то, по чему таможня чаще всего задаёт вопросы.</p>
+        </article>
+        <article class="service-card reveal" style="--d:.08s">
+          <span class="service-num">02</span>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Выпуск за 1 рабочий день</h3>
+          <p>Если документы в порядке. На пике делал до 130 ДТ в месяц — знаю, где бывают ошибки, и убираю их до подачи.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-num">03</span>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M9 13.2L8 21l4-2.2L16 21l-1-7.8"/></svg></div>
+          <h3>Подготовка под СТ-1</h3>
+          <p>Готовлю документы, чтобы вы спокойно подали в ТПП. Частично проверю фитосанитарные сертификаты: всё ли сходится с декларацией.</p>
+        </article>
+        <article class="service-card reveal" style="--d:.08s">
+          <span class="service-num">04</span>
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></div>
+          <h3>Статформы, платежи, документы</h3>
+          <p>Сделаю статформы по ЕАЭС — Казахстан, Беларусь, Киргизия, Армения. Посчитаю платежи, проверю контракт и транспортные документы.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== КАК ПРОХОДИТ РАБОТА ==================== -->
+  <section id="process" class="section process">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Как проходит работа</span>
+        <h2>Три шага — от сообщения в чат до выпуска</h2>
+        <p>Дистанционно, по всей России. Документы — в электронном виде.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step-num">1</span>
+          <h3>Пишете в чат</h3>
+          <p>Коротко описываете партию: порода, объём, направление. Присылаете документы, которые уже есть.</p>
+        </div>
+        <div class="step reveal" style="--d:.08s">
+          <span class="step-num">2</span>
+          <h3>Готовлю декларацию</h3>
+          <p>Проверяю контракт и транспортные документы, считаю платежи, заполняю графу 31 без типовых замечаний, готовлю статформы и документы под СТ-1.</p>
+        </div>
+        <div class="step reveal" style="--d:.16s">
+          <span class="step-num">3</span>
+          <h3>Подаю и веду до выпуска</h3>
+          <p>Подача в любой ЦЭД по всей России. Выпуск за 1 рабочий день, если документы в порядке.</p>
+        </div>
+      </div>
+      <div class="process-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.4 2.4 4.6-5"/></svg>
+        Подача во все ЦЭДы · удалённо по всей РФ · договор и оплата «в белую»
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== СТОИМОСТЬ ==================== -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Стоимость и условия</span>
+        <h2>Прозрачная цена без столичных наценок</h2>
+        <p>Стоимость зависит от объёма партии и сложности декларации. Точную цифру скажу после того, как посмотрю документы.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <div class="price-label">Декларация на экспорт лесоматериалов</div>
+          <div class="price"><span class="price-from">от</span> 3 000 <span class="price-dash">—</span> 7 000 <span class="price-cur">₽</span></div>
+          <div class="price-note">за декларацию · зависит от объёма партии и сложности</div>
+          <div class="price-compare">
+            <span class="compare-badge">Выгодно</span>
+            <p>В Москве аналогичные услуги стоят <b>до 15 000 ₽</b> — у меня адекватная цена без столичных наценок.</p>
+          </div>
+          <a class="btn btn-primary" href="#contact">Написать в чат — обсудим задачу</a>
+        </div>
+        <div class="terms reveal" style="--d:.08s">
+          <h3>Условия работы</h3>
+          <ul class="check-list">
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Работаю удалённо, по договору, «в белую»</span></li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Подача во все ЦЭДы, по всей РФ</span></li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Территориально — Лесосибирск: специфику местных отгрузок знаю изнутри</span></li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Работаю в программе «Альта-ГТД»</span></li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Кругляк, пиломатериалы, щепа</span></li>
+          </ul>
+          <div class="exclusion">
+            <span class="exclusion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+            <p><b>Не веду:</b> ФГИС ЛК (ЛесЕГАИС) и ЭСД.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ВОПРОСЫ ==================== -->
+  <section id="faq" class="section faq">
+    <div class="container faq-grid">
+      <div class="section-head reveal">
+        <span class="eyebrow">Вопросы и ответы</span>
+        <h2>Коротко о главном</h2>
+        <p>Если ответа на ваш вопрос здесь нет — напишите в чат, отвечу лично.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details open>
+          <summary>Что нужно, чтобы начать?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <p>Напишите в чат, что хотите оформить. Пришлите описание партии и документы, которые уже есть, — дальше подскажу, чего не хватает, и назову точную стоимость.</p>
+        </details>
+        <details>
+          <summary>Как вы работаете удалённо?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <p>По договору, «в белую». Обмен документами — в электронном виде, подача — во все ЦЭДы по всей России. Территориально нахожусь в Лесосибирске и знаю специфику местных отгрузок изнутри.</p>
+        </details>
+        <details>
+          <summary>С какими лесоматериалами вы работаете?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <p>Кругляк, пиломатериалы, щепа. По графе 31 сразу прописываю породу (русское и латинское название), сорт, размеры, объёмы с корой и без, допуски — чтобы не было типовых запросов таможни.</p>
+        </details>
+        <details>
+          <summary>Что входит в работу, а что — нет?<span class="faq-plus" aria-hidden="true"></span></summary>
+          <p>В работу входят декларация, расчёт платежей, статформы по ЕАЭС, проверка контракта и транспортных документов, подготовка под СТ-1 и частичная проверка фитосанитарных сертификатов. Не веду ФГИС ЛК (ЛесЕГАИС) и ЭСД.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== СВЯЗЬ ==================== -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-copy reveal">
+        <span class="eyebrow light">Связь</span>
+        <h2>Напишите в чат, что хотите оформить</h2>
+        <p>Опишите партию и пришлите документы, которые уже есть. Отвечу, скажу стоимость и сроки, подскажу, чего не хватает для выпуска.</p>
+        <ul class="contact-tags">
+          <li>Кругляк</li>
+          <li>Пиломатериалы</li>
+          <li>Щепа</li>
+          <li>Все ЦЭДы РФ</li>
+        </ul>
+      </div>
+      <div class="contact-card reveal" style="--d:.08s">
+        <div class="contact-card-title">Выберите удобный способ связи</div>
+        <div class="contact-links">
+          <a class="contact-link" data-contact="whatsapp" href="https://wa.me/79080118496" target="_blank" rel="noopener">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-12.3 7.5L3 20l1-4.5A8.4 8.4 0 1121 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></span>
+            <span><b>WhatsApp</b><small data-contact-label="whatsapp">Написать в чат · +7 908 011-84-96</small></span>
+            <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="contact-link" data-contact="phone" href="tel:+79080118496">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span>
+            <span><b>Позвонить</b><small data-contact-label="phone">+7 908 011-84-96</small></span>
+            <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="contact-link" data-contact="email" href="mailto:faxx20@mail.ru">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
+            <span><b>E-mail</b><small data-contact-label="email">faxx20@mail.ru</small></span>
+            <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+        <p class="contact-hint">Можно сразу прислать фото или сканы документов — так оценка будет точнее.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year">2026</span> Виктор Викторович · Таможенное декларирование экспорта лесоматериалов</div>
+    <div class="footer-links">
+      <a href="tel:+79080118496">+7 908 011-84-96</a>
+      <a href="mailto:faxx20@mail.ru">faxx20@mail.ru</a>
+      <a href="#services">Услуги</a>
+      <a href="#pricing">Стоимость</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contact">Связь</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ============================================================
+     КОНТАКТЫ. Чтобы поменять номер или почту — поправьте здесь:
+     они подставятся во все кнопки раздела «Связь».
+     ============================================================ */
+  const CONTACTS = {
+    whatsapp: "https://wa.me/79080118496",     // WhatsApp: https://wa.me/7XXXXXXXXXX
+    whatsappText: "Здравствуйте! Хочу оформить экспортную декларацию на лесоматериалы.",
+    phone: "+79080118496",                     // телефон для кнопки «Позвонить»
+    email: "faxx20@mail.ru"                    // ваш e-mail
+  };
+
+  (function () {
+    document.querySelectorAll("[data-contact]").forEach(function (link) {
+      var key = link.getAttribute("data-contact");
+      var value = CONTACTS[key];
+      if (!value) return;
+      if (key === "email") {
+        link.href = "mailto:" + value;
+      } else if (key === "phone") {
+        link.href = "tel:" + value;
+      } else {
+        link.href = value + (key === "whatsapp" && CONTACTS.whatsappText
+          ? "?text=" + encodeURIComponent(CONTACTS.whatsappText)
+          : "");
+        link.target = "_blank";
+        link.rel = "noopener";
+      }
+      var label = link.querySelector("[data-contact-label]");
+      if (label && key === "email") label.textContent = value;
+    });
+
+    var yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  })();
+
+  /* Плавное появление блоков при прокрутке */
+  (function () {
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("is-visible"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
